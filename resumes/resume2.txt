@@ -1,0 +1,16 @@
+Name: Priya Reddy
+
+Experience: 3 years
+
+Skills:
+Java
+Spring Boot
+MySQL
+REST APIs
+Git
+
+Education:
+B.Tech in Information Technology
+
+Projects:
+Built an online banking management system using Java Spring Boot and MySQL.

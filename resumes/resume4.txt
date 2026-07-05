@@ -1,0 +1,16 @@
+Name: Sneha Patel
+
+Experience: 4 years
+
+Skills:
+React
+JavaScript
+HTML
+CSS
+Node.js
+
+Education:
+B.Tech in Computer Science
+
+Projects:
+Created a full-stack e-commerce website with React and Node.js.

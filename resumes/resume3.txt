@@ -1,0 +1,16 @@
+Name: Kiran Kumar
+
+Experience: 2 years
+
+Skills:
+Python
+Machine Learning
+TensorFlow
+Pandas
+Scikit-learn
+
+Education:
+B.Tech in Artificial Intelligence
+
+Projects:
+Developed a fake news detection system using machine learning algorithms.

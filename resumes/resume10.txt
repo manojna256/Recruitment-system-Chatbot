@@ -1,0 +1,16 @@
+Name: Kavya Nair
+
+Experience: 3 years
+
+Skills:
+NLP
+Python
+Transformers
+LangChain
+Vector Databases
+
+Education:
+M.Tech in Artificial Intelligence
+
+Projects:
+Developed a Retrieval-Augmented Generation chatbot using LangChain, ChromaDB, and Gemini.

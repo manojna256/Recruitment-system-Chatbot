@@ -1,0 +1,16 @@
+Name: Anjali Mehta
+
+Experience: 1 year
+
+Skills:
+Android
+Kotlin
+Firebase
+SQLite
+Git
+
+Education:
+B.Tech in Computer Science
+
+Projects:
+Developed a mobile attendance management application for colleges.

@@ -1,0 +1,16 @@
+Name: Rohan Das
+
+Experience: 4 years
+
+Skills:
+Python
+Django
+PostgreSQL
+REST API
+Redis
+
+Education:
+B.Tech in Computer Science Engineering
+
+Projects:
+Built a hospital management system using Django and PostgreSQL.

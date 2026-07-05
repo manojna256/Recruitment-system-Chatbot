@@ -1,0 +1,16 @@
+Name: Rahul Sharma
+
+Experience: 2 years
+
+Skills:
+Python
+SQL
+FastAPI
+Docker
+Git
+
+Education:
+B.Tech in Computer Science Engineering
+
+Projects:
+Developed an AI-powered chatbot using Python and FastAPI for customer support automation.

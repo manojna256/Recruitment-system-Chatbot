@@ -1,0 +1,16 @@
+Name: Arjun Verma
+
+Experience: 5 years
+
+Skills:
+AWS
+Docker
+Kubernetes
+Terraform
+Linux
+
+Education:
+B.Tech in Information Technology
+
+Projects:
+Designed and deployed a scalable cloud infrastructure using AWS and Kubernetes.

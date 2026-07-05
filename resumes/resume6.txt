@@ -1,0 +1,16 @@
+Name: Neha Gupta
+
+Experience: 3 years
+
+Skills:
+Python
+Cybersecurity
+Network Security
+Wireshark
+Linux
+
+Education:
+B.Tech in Cyber Security
+
+Projects:
+Implemented a network intrusion detection system for enterprise environments.

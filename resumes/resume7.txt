@@ -1,0 +1,16 @@
+Name: Vikram Singh
+
+Experience: 2 years
+
+Skills:
+Data Analysis
+Python
+Power BI
+Excel
+SQL
+
+Education:
+B.Tech in Data Science
+
+Projects:
+Built an interactive sales analytics dashboard using Power BI and SQL.

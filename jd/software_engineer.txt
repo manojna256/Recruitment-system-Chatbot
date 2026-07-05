@@ -1,0 +1,71 @@
+Job Title: Python Backend Developer
+
+Company: Innovexa Technologies Pvt. Ltd.
+
+Job Type: Full-Time
+
+Experience Required:
+2–4 years
+
+Location:
+Hyderabad, Telangana (Hybrid)
+
+About the Company:
+Innovexa Technologies is a fast-growing software company specializing in Artificial Intelligence, Cloud Computing, and Enterprise Web Solutions. We are looking for a passionate Python Backend Developer to join our engineering team and contribute to scalable, high-performance applications.
+
+Job Responsibilities:
+• Design, develop, test, and maintain backend applications using Python.
+• Develop RESTful APIs using FastAPI or Flask.
+• Write clean, efficient, and maintainable code following industry best practices.
+• Design and optimize SQL database schemas and queries.
+• Collaborate with frontend developers, QA engineers, and DevOps teams.
+• Integrate third-party APIs and cloud services.
+• Participate in code reviews and Agile development processes.
+• Debug, troubleshoot, and optimize application performance.
+
+Required Technical Skills:
+• Python
+• FastAPI or Flask
+• SQL (PostgreSQL or MySQL)
+• Git & GitHub
+• REST API Development
+• Object-Oriented Programming
+• Data Structures and Algorithms
+
+Preferred Skills:
+• Docker
+• AWS or Azure
+• Machine Learning basics
+• LangChain
+• ChromaDB or Vector Databases
+• CI/CD pipelines
+
+Soft Skills:
+• Strong communication skills
+• Team collaboration
+• Problem-solving mindset
+• Time management
+• Quick learner
+
+Educational Qualification:
+Bachelor's degree in Computer Science, Information Technology, Artificial Intelligence, or a related field.
+
+Nice to Have:
+• Experience with AI chatbot development.
+• Knowledge of Retrieval-Augmented Generation (RAG).
+• Experience working with LLM APIs such as Gemini or OpenAI.
+• Experience using LangGraph or AI agents.
+
+Salary Range:
+₹8,00,000 – ₹12,00,000 per annum (Based on experience and skills)
+
+Benefits:
+• Health Insurance
+• Flexible Working Hours
+• Hybrid Work Model
+• Learning & Development Budget
+• Performance Bonus
+• Annual Salary Review
+
+Application Deadline:
+31 July 2026
